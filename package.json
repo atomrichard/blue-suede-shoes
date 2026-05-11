@@ -1,0 +1,35 @@
+{
+  "name": "blue-suede-shoes",
+  "version": "0.1.1",
+  "description": "Richard Atom's lightweight design system",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atomrichard/blue-suede-shoes.git"
+  },
+  "author": "Richard Atom",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "bugs": {
+    "url": "https://github.com/atomrichard/blue-suede-shoes/issues"
+  },
+  "homepage": "https://github.com/atomrichard/blue-suede-shoes#readme",
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "react": "^19.2.0",
+    "typescript": "^6.0.3"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
